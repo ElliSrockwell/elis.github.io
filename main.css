@@ -1,0 +1,783 @@
+/* =========================
+   GOOGLE FONT
+========================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap');
+
+/* =========================
+   ОБЩИЕ СТИЛИ
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Montserrat', sans-serif;
+    background:#ffe58a;
+    overflow-x:hidden;
+}
+
+/* =========================
+   ОСНОВНОЙ ФОН
+========================= */
+
+.wrapper{
+
+    width:100%;
+    min-height:100vh;
+
+    background:
+    linear-gradient(rgba(255,255,255,0.10) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.10) 1px, transparent 1px),
+    linear-gradient(to right, #ff7b1d, #ffe58a);
+
+    background-size:
+    10px 10px,
+    10px 10px,
+    100% 100%;
+
+    padding:10px;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.header{
+
+    width:100%;
+    height:90px;
+
+    background:#ff6f1d;
+
+    border-radius:0 0 30px 30px;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+
+    padding:0 25px;
+}
+
+/* =========================
+   LOGO
+========================= */
+
+.logo{
+
+    display:flex;
+    align-items:center;
+
+    text-decoration:none;
+}
+
+.logo-image{
+
+    height:70px;
+
+    object-fit:contain;
+}
+
+/* =========================
+   SEARCH
+========================= */
+
+.search{
+
+    width:650px;
+    height:55px;
+
+    background:#f5e9e5;
+
+    border-radius:40px;
+
+    display:flex;
+    align-items:center;
+
+    padding:0 20px;
+
+    margin-left:20px;
+    margin-right:auto;
+}
+
+.search-icon{
+
+    font-size:35px;
+
+    margin-right:15px;
+}
+
+.search input{
+
+    width:100%;
+
+    border:none;
+    outline:none;
+
+    background:transparent;
+
+    font-size:28px;
+
+    color:#666;
+}
+
+/* =========================
+   HEADER ICONS
+========================= */
+
+.header-icons{
+
+    display:flex;
+    align-items:center;
+
+    gap:25px;
+}
+
+.header-icons a{
+
+    text-decoration:none;
+
+    font-size:35px;
+}
+
+/* =========================
+   LOGIN BUTTON
+========================= */
+
+.login-btn{
+
+    width:200px;
+    height:60px;
+
+    border:none;
+
+    border-radius:30px;
+
+    background:#6f1f00;
+
+    color:white;
+
+    font-size:32px;
+    font-weight:700;
+
+    cursor:pointer;
+
+    margin-left:20px;
+
+    transition:0.3s;
+}
+
+.login-btn:hover{
+
+    background:#531500;
+}
+
+/* =========================
+   MAIN CONTENT
+========================= */
+
+.main{
+
+    display:flex;
+
+    gap:25px;
+
+    margin-top:15px;
+}
+
+/* =========================
+   SIDEBAR
+========================= */
+
+.sidebar{
+
+    width:320px;
+    min-height:700px;
+
+    background:#ff6f1d;
+
+    border-radius:30px;
+
+    padding:20px 15px;
+}
+
+.sidebar-title{
+
+    color:white;
+
+    font-size:24px;
+    font-weight:700;
+
+    margin-bottom:20px;
+}
+
+/* =========================
+   CATEGORY BUTTONS
+========================= */
+
+.category-btn{
+
+    width:100%;
+    height:55px;
+
+    background:#d9d9d9;
+
+    border-radius:25px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    margin-bottom:15px;
+
+    color:#5b0000;
+
+    font-size:22px;
+    font-weight:700;
+
+    text-decoration:none;
+
+    transition:0.3s;
+}
+
+.category-btn:hover{
+
+    background:white;
+
+    transform:translateX(5px);
+}
+
+/* =========================
+   CONTENT
+========================= */
+
+.content{
+
+    flex:1;
+}
+
+/* =========================
+   TITLES
+========================= */
+
+.block-title{
+
+    width:max-content;
+
+    min-width:220px;
+
+    height:70px;
+
+    background:#ff7a1a;
+
+    border-radius:35px;
+
+    padding:0 35px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    color:white;
+
+    font-size:40px;
+    font-weight:800;
+
+    margin-bottom:25px;
+}
+
+/* =========================
+   PROMO GRID
+========================= */
+
+.promo-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(6, 1fr);
+
+    gap:18px;
+}
+
+/* =========================
+   PROMO CARD
+========================= */
+
+.promo-card{
+
+    height:320px;
+
+    border-radius:25px;
+
+    overflow:hidden;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+.promo-card:hover{
+
+    transform:translateY(-5px);
+}
+
+.promo-card img{
+
+    width:100%;
+    height:100%;
+
+    object-fit:cover;
+
+    display:block;
+}
+
+/* =========================
+   POPULAR
+========================= */
+
+.popular{
+
+    margin-top:30px;
+}
+
+.popular-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3, 1fr);
+
+    gap:20px;
+}
+
+.popular-card{
+
+    height:220px;
+
+    background:#ffd6cf;
+
+    border-radius:25px;
+
+    overflow:hidden;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+.popular-card:hover{
+
+    transform:scale(1.03);
+}
+
+.popular-card img{
+
+    width:100%;
+    height:100%;
+
+    object-fit:cover;
+}
+
+/* =========================
+   PRODUCT GRID
+========================= */
+
+.products-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3, 1fr);
+
+    gap:20px;
+}
+
+.product-card{
+
+    height:220px;
+
+    background:#ffd6cf;
+
+    border-radius:25px;
+
+    overflow:hidden;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+.product-card:hover{
+
+    transform:scale(1.03);
+}
+
+.product-card img{
+
+    width:100%;
+    height:100%;
+
+    object-fit:cover;
+}
+
+/* =========================
+   REVIEW CARD
+========================= */
+
+.review-card{
+
+    width:100%;
+
+    background:rgba(255, 209, 209, 0.75);
+
+    border-radius:25px;
+
+    padding:20px;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+
+    margin-bottom:25px;
+}
+
+.review-left{
+
+    width:65%;
+}
+
+.review-name{
+
+    width:250px;
+    height:50px;
+
+    background:white;
+
+    border-radius:25px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    margin-bottom:20px;
+
+    font-size:28px;
+    font-weight:700;
+}
+
+.review-text{
+
+    background:white;
+
+    border-radius:25px;
+
+    padding:25px;
+
+    color:#5b0000;
+
+    font-size:30px;
+    font-weight:700;
+}
+
+.review-image{
+
+    width:280px;
+
+    border-radius:25px;
+}
+
+/* =========================
+   FORM PANEL
+========================= */
+
+.form-panel{
+
+    width:300px;
+
+    background:rgba(255, 209, 209, 0.75);
+
+    border-radius:25px;
+
+    padding:20px;
+}
+
+.form-title{
+
+    width:240px;
+    height:60px;
+
+    background:#ff7a1a;
+
+    border-radius:30px;
+
+    margin:0 auto 20px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    color:white;
+
+    font-size:24px;
+    font-weight:700;
+}
+
+.input{
+
+    width:100%;
+    height:50px;
+
+    border:none;
+    outline:none;
+
+    border-radius:25px;
+
+    margin-bottom:18px;
+
+    padding:0 20px;
+
+    font-size:20px;
+    font-weight:700;
+}
+
+.textarea{
+
+    width:100%;
+    height:130px;
+
+    border:none;
+    outline:none;
+
+    border-radius:25px;
+
+    padding:20px;
+
+    resize:none;
+
+    margin-bottom:20px;
+
+    font-size:18px;
+}
+
+.send-btn{
+
+    width:170px;
+    height:45px;
+
+    border:none;
+
+    border-radius:25px;
+
+    background:#ff7a1a;
+
+    color:white;
+
+    font-size:22px;
+    font-weight:700;
+
+    cursor:pointer;
+
+    display:block;
+
+    margin:auto;
+
+    transition:0.3s;
+}
+
+.send-btn:hover{
+
+    background:#e06000;
+}
+
+/* =========================
+   PROFILE
+========================= */
+
+.profile-info{
+
+    width:100%;
+
+    background:rgba(255, 209, 209, 0.75);
+
+    border-radius:25px;
+
+    padding:30px;
+
+    color:#5b0000;
+
+    font-size:24px;
+    font-weight:700;
+
+    line-height:1.7;
+
+    margin-bottom:20px;
+}
+
+/* =========================
+   CART
+========================= */
+
+.cart-box{
+
+    background:rgba(255, 209, 209, 0.75);
+
+    border-radius:25px;
+
+    padding:20px;
+
+    margin-bottom:20px;
+}
+
+.cart-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(4, 1fr);
+
+    gap:15px;
+}
+
+.cart-item{
+
+    height:180px;
+
+    background:white;
+
+    border-radius:25px;
+
+    overflow:hidden;
+}
+
+.cart-item img{
+
+    width:100%;
+    height:100%;
+
+    object-fit:cover;
+}
+
+/* =========================
+   CONTACTS
+========================= */
+
+.contacts{
+
+    width:100%;
+
+    background:#ff6f1d;
+
+    border-radius:25px;
+
+    padding:25px;
+
+    margin-top:30px;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+.contact-block{
+
+    color:white;
+
+    font-size:22px;
+    font-weight:700;
+}
+
+/* =========================
+   CHAT BUTTON
+========================= */
+
+.chat-btn{
+
+    position:fixed;
+
+    right:20px;
+    bottom:20px;
+
+    width:170px;
+    height:70px;
+
+    background:#6f1f00;
+
+    border-radius:30px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    gap:10px;
+
+    color:white;
+
+    font-size:34px;
+    font-weight:700;
+
+    text-decoration:none;
+
+    box-shadow:0 5px 15px rgba(0,0,0,0.3);
+
+    z-index:999;
+
+    transition:0.3s;
+}
+
+.chat-btn:hover{
+
+    transform:scale(1.05);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+.social-icon{
+
+    width:70px;
+    height:70px;
+
+    background:#3d0d00;
+
+    border-radius:20px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    color:#ff7a1a;
+
+    font-size:34px;
+    font-weight:800;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+.social-icon:hover{
+
+    transform:scale(1.08);
+}
+@media(max-width:1400px){
+
+    .promo-grid{
+
+        grid-template-columns:repeat(3, 1fr);
+    }
+
+    .popular-grid{
+
+        grid-template-columns:repeat(2, 1fr);
+    }
+
+    .products-grid{
+
+        grid-template-columns:repeat(2, 1fr);
+    }
+
+    .search{
+
+        width:350px;
+    }
+}
